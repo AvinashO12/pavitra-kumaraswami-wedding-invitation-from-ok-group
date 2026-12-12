@@ -1,1 +1,1 @@
-# Wedding-invitation-from-OK-group
+# wedding-invitation-from-ok-group
