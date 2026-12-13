@@ -13,14 +13,14 @@ window.INVITE = {
     dateLine: "19 & 20 DECEMBER 2026",
     sealHint: "TAP THE SEAL TO OPEN",
     // Background image for the opening screen, e.g. "images/intro-bg.jpg" ("" = plain maroon)
-    background: "images/intro-bg.jpg",
+    background: "intro-bg.jpg",
     overlay: 0.55          // 0 = no dark tint, 1 = fully dark (keeps the text readable)
   },
 
   // Hero
   hero: {
     // Optional background photo for the first page, e.g. "images/hero-bg.jpg" ("" = default gradient)
-    background: "images/hero-bg.jpg",
+    background: "hero-bg.jpg",
     overlay: 0.55,         // dark tint over the photo so the names stay readable (0 to 1)
     blessing: "|| SHREE GANESHAYA NAMAH ||",
     invitedText: "Together with their families invite you to the wedding of",
