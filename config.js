@@ -41,7 +41,7 @@ window.INVITE = {
       parentsLabel: "Daughter of",
       parents: "Smt. Netravati & Sri Kalleshappa B K",
       // place: "Sharma Family, Mysuru",
-      photo: "Bride.jpeg" // e.g. "images/bride.jpg" (leave empty for a decorative placeholder)
+      photo: "pavitra.jpeg" // e.g. "images/bride.jpg" (leave empty for a decorative placeholder)
     },
     groom: {
       name: "Kumaraswami P M", details: "M.Pharma.",
