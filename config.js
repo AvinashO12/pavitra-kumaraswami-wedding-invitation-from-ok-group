@@ -116,9 +116,9 @@ window.INVITE = {
     title: "Our Love Story & Memories",
     text: "Beautiful moments captured forever. Tap a photo to view it full screen.",
     slides: [
-      { src: "images/Pavi3.jpeg", title: "Timeless Elegance", caption: "A glance of forever, rooted in grace, love, and sacred devotion.", tag: "romantic" },
-      { src: "images/Pavi.jpeg", title: "First Hello", caption: "Where our story quietly began.", tag: "beginnings" },
-      { src: "images/hero-bg.jpg", title: "Together", caption: "Every day is better with you.", tag: "joy" }
+      { src: "Pavi3.jpeg", title: "Timeless Elegance", caption: "A glance of forever, rooted in grace, love, and sacred devotion.", tag: "romantic" },
+      { src: "Pavi.jpeg", title: "First Hello", caption: "Where our story quietly began.", tag: "beginnings" },
+      { src: "hero-bg.jpg", title: "Together", caption: "Every day is better with you.", tag: "joy" }
     ]
   },
 
