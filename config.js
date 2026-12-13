@@ -41,14 +41,14 @@ window.INVITE = {
       parentsLabel: "Daughter of",
       parents: "Smt. Netravati & Sri Kalleshappa B K",
       // place: "Sharma Family, Mysuru",
-      photo: "images/bride.jpeg" // e.g. "images/bride.jpg" (leave empty for a decorative placeholder)
+      photo: "bride.jpeg" // e.g. "images/bride.jpg" (leave empty for a decorative placeholder)
     },
     groom: {
       name: "Kumaraswami P M", details: "M.Pharma.",
       parentsLabel: "Son of",
       parents: "Smt. Pushpa P & Sri Mallikarjunayya",
       // place: "Gowda Family, Hassan",
-      photo: "images/Groom.jpeg"
+      photo: "Groom.jpeg"
     },
     signoff: "With love, the Kalleshappa & Mallikarjunayya Families",
     contacts: "Kalleshappa & Mallikarjunayya Families • +91 98807 63055, +91 80506 47255"
@@ -64,7 +64,7 @@ window.INVITE = {
       date: "Saturday, 19 December 2026",
       time: "7:30 PM onwards",
       timeNote: "Followed by grand dinner",
-      photo: "images/Pavi3.jpeg"
+      photo: "Pavi3.jpeg"
     },
     {
       tag: "Day 2 Auspicious Union",
@@ -73,7 +73,7 @@ window.INVITE = {
       date: "Sunday, 20 December 2026",
       time: "9:50 AM to 10:30 AM",
       timeNote: "Followed by traditional lunch",
-      photo: "images/Pavi.jpeg"
+      photo: "Pavi.jpeg"
     }
   ],
 
@@ -97,7 +97,7 @@ window.INVITE = {
     calendarMonth: 12,             // 1-12
     highlight: { 19: "•", 20: "★" },
     legend: "19 Dec: Reception • 20 Dec: Muhurtham",
-    photo: "images/Pavi.jpeg"
+    photo: "Pavi.jpeg"
   },
 
   // Add-to-calendar (.ics)
@@ -128,5 +128,5 @@ window.INVITE = {
   },
 
   // Background music: put an mp3 in /audio and set the path. Leave "" to hide the button.
-  music: { src: "audio/Pavitra Weds Kumaraswami.mp3", startAt: 0 }
+  music: { src: "Pavitra Weds Kumaraswami.mp3", startAt: 0 }
 };
