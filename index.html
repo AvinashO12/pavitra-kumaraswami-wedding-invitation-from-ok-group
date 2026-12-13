@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#4a0d18" />
+  <title>Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to our wedding celebrations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+
+  <!-- Intro / seal screen -->
+  <section id="intro" class="intro">
+    <div class="panel top"><div class="panel-bg"></div></div>
+    <div class="panel bottom"><div class="panel-bg"></div></div>
+    <div class="intro-inner">
+      <p class="eyebrow" id="introEyebrow"></p>
+      <h1 class="script" id="introTitle"></h1>
+      <p class="intro-sub" id="introSub"></p>
+      <p class="intro-date" id="introDate"></p>
+      <button id="sealBtn" class="seal" aria-label="Open invitation">
+        <span class="seal-ring"></span>
+        <span class="seal-core">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="50" cy="50" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="50" cy="50" r="6" fill="currentColor"/>
+            <path d="M50 12v14M50 74v14M12 50h14M74 50h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+      </button>
+      <p class="seal-hint" id="sealHint"></p>
+    </div>
+  </section>
+
+  <main id="invitation" class="invitation" hidden>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="petals" id="petals" aria-hidden="true"></div>
+      <div class="hero-inner reveal">
+        <div class="ganesha" aria-hidden="true">
+          <img src="images/ganesha.jpg" alt="Loard Ganesha" />
+          <!-- <svg viewBox="0 0 120 120" ><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M60 22c-14 0-24 10-24 24 0 8 4 14 9 18-6 4-9 10-9 18h48c0-8-3-14-9-18 5-4 9-10 9-18 0-14-10-24-24-24z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="52" cy="46" r="2" fill="currentColor"/><circle cx="68" cy="46" r="2" fill="currentColor"/> </svg> -->
+        </div>
+        <p class="blessing" id="heroBlessing"></p>
+        <div class="ornament">✤</div>
+        <p class="lead" id="heroInvited"></p>
+        <h2 class="script big" id="heroBride"></h2>
+        <p class="person-sub" id="heroBrideSub"></p>
+        <p class="weds" id="heroWeds"></p>
+        <h2 class="script big" id="heroGroom"></h2>
+        <p class="person-sub" id="heroGroomSub"></p>
+        <p class="hero-date" id="heroDate"></p>
+        <p class="hero-venue" id="heroVenue"></p>
+        <p class="scroll-hint">Scroll To Explore<span class="arrow">⌄</span></p>
+      </div>
+    </section>
+
+    <!-- Families -->
+    <section class="section families">
+      <div class="reveal">
+        <p class="eyebrow" id="famKicker"></p>
+        <h2 class="heading" id="famTitle"></h2>
+        <div class="ornament">✤</div>
+        <p class="lead" id="famText"></p>
+      </div>
+      <div class="family-grid">
+        <article class="person-card reveal" id="brideCard"></article>
+        <article class="person-card reveal" id="groomCard"></article>
+      </div>
+      <p class="signoff reveal" id="famSignoff"></p>
+      <p class="contacts reveal" id="famContacts"></p>
+    </section>
+
+    <!-- Events -->
+    <section class="section events">
+      <div class="reveal">
+        <p class="eyebrow" id="evKicker"></p>
+        <h2 class="heading" id="evTitle"></h2>
+        <div class="ornament">✤</div>
+      </div>
+      <div id="eventList" class="event-list"></div>
+    </section>
+
+    <!-- Venue -->
+    <section class="section venue">
+      <div class="venue-card reveal">
+        <p class="eyebrow" id="venKicker"></p>
+        <h3 class="venue-name" id="venName"></h3>
+        <p class="venue-addr" id="venAddr"></p>
+        <p class="dress" id="venDress"></p>
+        <a id="venMap" class="btn" target="_blank" rel="noopener">Open in Google Maps</a>
+        <p class="signoff" id="venSign"></p>
+      </div>
+    </section>
+
+    <!-- Countdown + calendar -->
+    <section class="section countdown">
+      <div class="reveal">
+        <p class="eyebrow" id="cdKicker"></p>
+        <h2 class="heading" id="cdTitle"></h2>
+        <div class="ornament">✤</div>
+        <p class="lead" id="cdText"></p>
+      </div>
+      <div class="timer reveal" id="timer">
+        <div><span id="tDays">00</span><small>DAYS</small></div>
+        <div><span id="tHours">00</span><small>HOURS</small></div>
+        <div><span id="tMins">00</span><small>MINS</small></div>
+        <div><span id="tSecs">00</span><small>SECS</small></div>
+      </div>
+      <div class="calendar reveal">
+        <p class="cal-month" id="calMonth"></p>
+        <div class="cal-grid" id="calGrid"></div>
+        <p class="cal-legend" id="calLegend"></p>
+        <button id="addCal" class="btn">Add To Calendar</button>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery">
+      <div class="reveal">
+        <p class="eyebrow" id="galKicker"></p>
+        <h2 class="heading" id="galTitle"></h2>
+        <div class="ornament">✤</div>
+        <p class="lead" id="galText"></p>
+      </div>
+      <div class="slider reveal">
+        <button class="nav prev" id="prev" aria-label="Previous">‹</button>
+        <div class="slide-frame" id="slideFrame" tabindex="0" role="button" aria-label="Open photo full screen"></div>
+        <button class="nav next" id="next" aria-label="Next">›</button>
+      </div>
+      <p class="counter" id="counter"></p>
+      <div class="slide-text">
+        <span class="tag" id="slideTag"></span>
+        <h4 id="slideTitle"></h4>
+        <p id="slideCaption"></p>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="section closing">
+      <blockquote class="reveal" id="closeQuote"></blockquote>
+      <p class="signoff reveal" id="closeSign"></p>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lbClose" aria-label="Close">✕</button>
+    <div id="lbContent"></div>
+  </div>
+
+  <!-- Music -->
+  <button id="musicBtn" class="music" hidden aria-label="Toggle music">♪ Music</button>
+  <audio id="bgm" loop preload="none"></audio>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
